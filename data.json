@@ -1,0 +1,188 @@
+{
+  "name": "Đặng Vân Giang (鄧雲江)",
+  "title": "Master's Student in Industrial Engineering & Management | Yuan Ze University",
+  "location": "Taoyuan, Taiwan",
+  "bio": "Information Technology graduate, currently a first-year Master's student in Industrial Engineering and Management at Yuan Ze University. Experienced in manufacturing and equipment purchasing (Foxconn). ",
+  "portrait": "/static/images/certs/portrait.jpg",
+
+  "education": [
+    {
+      "degree": "Master's Student in Industrial Engineering & Management",
+      "school": "Yuan Ze University, Taiwan",
+      "year": "2026 - Present",
+      "desc": "Focusing on Operations Research and Industrial Data Analysis",
+      "advisor": "Advisor: Prof Liang Y.C."
+    },
+    {
+      "degree": "Bachelor's Degree in Information Technology",
+      "school": "FPT University, Vietnam",
+      "year": "2019 - 2023",
+      "advisor": "",
+      "desc": "Specialized in Software Development"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Equipment Purchasing Specialist",
+      "company": "Fukang - Foxconn",
+      "year": "2025 - 2026",
+      "desc": "Managed equipment purchasing operations, negotiated contracts, and collaborated directly with industrial equipment suppliers."
+    },
+    {
+      "title": "Project Manager",
+      "company": "Fukang - Foxconn",
+      "year": "6/2025- 8/2025",
+      "desc": "Cooperate with different departments to manage and implement projects, ensuring timely delivery and quality standards - Probation  "
+    },
+    {
+      "title": "Software Engineer",
+      "company": "FPT Software",
+      "year": "2024- 2025",
+      "desc": "Software Developer, Full Stack Automation Tester Engineer - On Board Training"
+    }
+  ],
+  "research": [
+    {
+      "title": "A Data-Driven Optimization Framework for Academic Course Scheduling and Graduation Planning",
+      "authors": "Liang Y.-C.*, Thao P.D., Chalutong M., Dang V.G.",
+      "company": "0306 - Conference paper CIIE 2026 - Tsing Hua University, XinZhu, Taiwan",
+      "year": "2026/11/14",
+      "desc": ""
+    }
+  ],
+  "skills": [
+    "Operations Research",
+    "Python",
+    "Inventory Management",
+    "Supply Chain",
+    "Excel/VBA"
+  ],
+  "languages": [
+    "Vietnamese ",
+    "English (TOEIC 915)",
+    "Chinese (TOCFL B1)",
+    "French (TCF B2)",
+    "Korean (TOPIK 4)"
+  ],
+  "interests": [
+    "Industrial Engineering",
+    "Data Analysis",
+    "Operations Research",
+    "Optimization"
+  ],
+  "reading-papers": [
+    {
+      "title": "A Data-Driven Optimization Framework for Academic Course Scheduling and Graduation Planning",
+      "authors": "Liang Y.C.*, Thao P.D., Chalutong M., Dang V.G.",
+      "content": "This paper presents a data-driven optimization framework for academic course scheduling and graduation planning.",
+      "status": "Reading",
+      "link": "https://www.researchgate.net/publication/377187905_A_Data-Driven_Optimization_Framework_for_Academic_Course_Scheduling_and_Graduation_Planning"
+    },
+    {
+      "title": "A Data-Driven Optimization Framework for Academic Course Scheduling and Graduation Planning",
+      "authors": "Liang Y.C.*, Thao P.D., Chalutong M., Dang V.G.",
+      "content": "This paper presents a data-driven optimization framework for academic course scheduling and graduation planning.",
+      "status": "Reading",
+      "link": "https://www.researchgate.net/publication/377187905_A_Data-Driven_Optimization_Framework_for_Academic_Course_Scheduling_and_Graduation_Planning"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "English - TOEIC 915",
+      "year": "2026 - 2028",
+      "image": "/static/images/certs/toeic_cert.jpeg"
+    },
+    {
+      "name": "Mandarin - TOCFL Band B1",
+      "year": "2026-2008",
+      "image": "/static/images/certs/tocfl_cert.jpeg"
+    },
+    {
+      "name": "Korean - TOPIK 4",
+      "year": "2024-2026",
+      "image": "/static/images/certs/korean_cert.jpeg"
+    },
+    {
+      "name": "French - TCF B2",
+      "year": "2020-2022",
+      "image": "/static/images/certs/french_cert.jpeg"
+    }
+  ],
+  "language_posts": [
+    {
+      "title": "Mandarin Hanzi Practice: 默寫",
+      "date": "Nov 24, 2026",
+      "text": "你好, 我喜歡台灣！",
+      "tag": ["Chinese"],
+      "images": [
+        "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&q=80&w=700",
+        "https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&q=80&w=700"
+      ]
+    },
+    {
+      "title": "15-minute Daily French Revival",
+      "date": "Oct 15, 2026",
+      "text": "Bonjour! J'aime la france et la culture française. C'est un plaisir de pratiquer cette belle langue chaque jour.",
+      "tag": ["French"],
+      "images": [
+        "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&q=80&w=700"
+      ]
+    }
+  ],
+  "language_resources": [
+    {
+      "language": "French",
+      "items": [
+        {
+          "name": "RFI Savoirs - Journal en français facile",
+          "url": "https://francaisfacile.rfi.fr/"
+        },
+        {
+          "name": "TV5MONDE Apprendre",
+          "url": "https://apprendre.tv5monde.com/"
+        }
+      ]
+    },
+    {
+      "language": "Korean",
+      "items": [
+        { "name": "TOPIK II Vocabulary & Writing Notes", "url": "#" },
+        {
+          "name": "Talk To Me In Korean",
+          "url": "https://talktomeinkorean.com/"
+        }
+      ]
+    },
+    {
+      "language": "Indonesian",
+      "items": [
+        { "name": "Duolingo Indonesian Notes", "url": "#" },
+        { "name": "Basic Conversational Phrases", "url": "#" }
+      ]
+    }
+  ],
+  "other_images": [
+    {
+      "sport_name": "Badminton",
+      "images": [
+        {
+          "name": "Badminton award",
+          "url": "/static/images/img1.jpg"
+        },
+        {
+          "name": "Badminton with friends",
+          "url": "/static/images/img2.jpg"
+        }
+      ]
+    },
+    {
+      "sport_name": "Table Tennis",
+      "images": [
+        {
+          "name": "Table Tennis award",
+          "url": "/static/images/table tennis.png"
+        }
+      ]
+    }
+  ]
+}

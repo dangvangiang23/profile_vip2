@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đặng Vân Giang - Profile</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap");
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 88px;
+      }
+      body {
+        font-family: "Plus Jakarta Sans", sans-serif;
+      }
+      details summary::-webkit-details-marker {
+        display: none;
+      }
+    </style>
+  </head>
+  <body class="bg-[#E6ECE7] text-[#1A241E] min-h-screen overflow-x-hidden">
+    <!-- Fixed Menu Button (giữ nguyên nút sidebar cũ) -->
+    <button
+      id="menuBtn"
+      class="fixed top-4 left-4 sm:left-6 z-50 p-2.5 bg-[#F4F7F4]/95 backdrop-blur border border-[#3B5241]/30 rounded-full text-[#3B5241] hover:bg-[#D4E0D6] transition focus:outline-none shadow-sm"
+      aria-label="Toggle Menu"
+    >
+      <svg
+        id="iconOpen"
+        class="w-5 h-5 sm:w-6 sm:h-6 transition-transform duration-300"
+        fill="none"
+        stroke="currentColor"
+        viewBox="0 0 24 24"
+      >
+        <path
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          d="M4 6h16M4 12h16M4 18h16"
+        ></path>
+      </svg>
+      <svg
+        id="iconClose"
+        class="w-5 h-5 sm:w-6 sm:h-6 hidden transition-transform duration-300"
+        fill="none"
+        stroke="currentColor"
+        viewBox="0 0 24 24"
+      >
+        <path
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          d="M6 18L18 6M6 6l12 12"
+        ></path>
+      </svg>
+    </button>
+
+    <!-- Top Navbar hiện sẵn (chừa chỗ bên trái cho nút sidebar) -->
+    <header
+      class="sticky top-0 z-30 bg-[#E6ECE7]/90 backdrop-blur border-b border-[#3B5241]/20"
+    >
+      <div
+        class="w-full max-w-7xl mx-auto pl-16 sm:pl-20 pr-6 sm:pr-10 lg:px-16 h-16 flex items-center justify-between gap-4 overflow-x-auto"
+      >
+        <nav class="flex items-center gap-2 sm:gap-5 shrink-0">
+          <a
+            href="#about"
+            class="nav-link text-xs sm:text-sm font-semibold uppercase tracking-wider text-[#3B5241] hover:text-[#1A241E] px-2.5 py-1.5 rounded-lg hover:bg-[#D4E0D6]/70 transition whitespace-nowrap"
+            >About</a
+          >
+          <a
+            href="#education"
+            class="nav-link text-xs sm:text-sm font-semibold uppercase tracking-wider text-[#3B5241] hover:text-[#1A241E] px-2.5 py-1.5 rounded-lg hover:bg-[#D4E0D6]/70 transition whitespace-nowrap"
+            >Education</a
+          >
+          <a
+            href="#experience"
+            class="nav-link text-xs sm:text-sm font-semibold uppercase tracking-wider text-[#3B5241] hover:text-[#1A241E] px-2.5 py-1.5 rounded-lg hover:bg-[#D4E0D6]/70 transition whitespace-nowrap"
+            >Work Experience</a
+          >
+          <a
+            href="#research"
+            class="nav-link text-xs sm:text-sm font-semibold uppercase tracking-wider text-[#3B5241] hover:text-[#1A241E] px-2.5 py-1.5 rounded-lg hover:bg-[#D4E0D6]/70 transition whitespace-nowrap"
+            >Research Work</a
+          >
+          <a
+            href="#skills"
+            class="nav-link text-xs sm:text-sm font-semibold uppercase tracking-wider text-[#3B5241] hover:text-[#1A241E] px-2.5 py-1.5 rounded-lg hover:bg-[#D4E0D6]/70 transition whitespace-nowrap"
+            >Skills & Languages</a
+          >
+        </nav>
+
+        <a
+          href="./languages.html"
+          class="hidden md:inline-flex items-center gap-1 text-xs font-semibold uppercase tracking-wider text-[#3B5241] border border-[#3B5241]/30 bg-[#F4F7F4] px-3 py-1.5 rounded-full hover:bg-[#D4E0D6] transition shrink-0"
+          >Journal ↗</a
+        >
+      </div>
+    </header>
+
+    <!-- Overlay (giữ nguyên sidebar cũ) -->
+    <div
+      id="overlay"
+      class="fixed inset-0 bg-[#1A241E]/30 backdrop-blur-sm z-30 hidden transition-opacity duration-300 opacity-0 cursor-pointer"
+    ></div>
+
+    <!-- Sidebar Navigation (giữ nguyên) -->
+    <nav
+      id="sidebar"
+      class="fixed inset-y-0 left-0 w-72 bg-[#F4F7F4] border-r border-[#3B5241]/30 z-40 transform -translate-x-full transition-transform duration-300 ease-in-out flex flex-col shadow-2xl"
+    >
+      <div class="p-10 pt-24 flex flex-col gap-6 h-full">
+        <h2
+          class="text-xl font-bold tracking-widest uppercase mb-2 border-b border-[#3B5241]/30 pb-4 text-[#3B5241]"
+        >
+          Navigation
+        </h2>
+        <a
+          href="#about"
+          class="nav-link font-semibold text-sm tracking-wider uppercase text-[#1A241E] hover:text-[#4A5D4E] transition"
+          >About</a
+        >
+        <a
+          href="#education"
+          class="nav-link font-semibold text-sm tracking-wider uppercase text-[#1A241E] hover:text-[#4A5D4E] transition"
+          >Education</a
+        >
+        <a
+          href="#experience"
+          class="nav-link font-semibold text-sm tracking-wider uppercase text-[#1A241E] hover:text-[#4A5D4E] transition"
+          >Work Experience</a
+        >
+        <a
+          href="#research"
+          class="nav-link font-semibold text-sm tracking-wider uppercase text-[#1A241E] hover:text-[#4A5D4E] transition"
+          >Research Work</a
+        >
+        <a
+          href="#skills"
+          class="nav-link font-semibold text-sm tracking-wider uppercase text-[#1A241E] hover:text-[#4A5D4E] transition"
+          >Skills & Languages</a
+        >
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="w-full max-w-7xl mx-auto px-6 sm:px-10 lg:px-16 pt-8 pb-20">
+      <!-- HERO / ABOUT -->
+      <section
+        id="about"
+        class="mb-12 p-6 sm:p-10 lg:p-12 rounded-3xl border border-[#3B5241]/30 bg-[#C9D8CC] text-[#1A241E] flex flex-col lg:flex-row items-center lg:items-start justify-between gap-10 lg:gap-14 shadow-sm"
+      >
+        <div class="lg:w-[62%] flex flex-col justify-center">
+          <h1
+            id="profileName"
+            class="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-semibold tracking-tight text-[#1A241E] mb-4 leading-tight"
+          ></h1>
+          <p
+            id="profileLocation"
+            class="text-xs sm:text-sm font-bold text-[#3B5241] mb-6 uppercase tracking-widest"
+          ></p>
+          <p
+            id="profileBio"
+            class="text-base sm:text-lg leading-relaxed text-[#1A241E]/90 mb-8"
+          ></p>
+
+          <!-- Keyword Boxes -->
+          <div id="profileInterests" class="flex flex-wrap gap-2.5 mb-8"></div>
+
+          <div class="flex gap-6 items-center pt-1">
+            <span class="font-semibold text-sm tracking-wide text-[#3B5241]"
+              >@dangvangiang</span
+            >
+            <span class="text-xl cursor-pointer hover:opacity-70 transition"
+              >📷</span
+            >
+            <span class="text-xl cursor-pointer hover:opacity-70 transition"
+              >🔗</span
+            >
+            <span class="text-xl cursor-pointer hover:opacity-70 transition"
+              >✉️</span
+            >
+          </div>
+        </div>
+
+        <div class="lg:w-[38%] w-full flex justify-center lg:justify-end">
+          <div
+            class="w-full max-w-[340px] sm:max-w-[360px] aspect-[4/5] rounded-2xl overflow-hidden border-2 border-[#3B5241]/35 shadow-md bg-[#B9CBBB]"
+          >
+            <img
+              id="profilePortrait"
+              src=""
+              alt="Profile Picture"
+              class="w-full h-full object-cover object-top"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- 1. EDUCATION -->
+      <details id="education" class="mb-10 group" open>
+        <summary
+          class="flex justify-between items-center cursor-pointer pb-3 border-b border-[#3B5241]/30 list-none select-none"
+        >
+          <h2
+            class="text-2xl sm:text-3xl font-semibold tracking-tight text-[#3B5241]"
+          >
+            Education
+          </h2>
+          <svg
+            class="w-6 h-6 text-[#3B5241] transform transition-transform duration-300 group-open:rotate-180"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M19 9l-7 7-7-7"
+            ></path>
+          </svg>
+        </summary>
+        <div id="educationList" class="flex flex-col gap-2.5 mt-4"></div>
+      </details>
+
+      <!-- 2. WORK EXPERIENCE -->
+      <details id="experience" class="mb-10 group" open>
+        <summary
+          class="flex justify-between items-center cursor-pointer pb-3 border-b border-[#3B5241]/30 list-none select-none"
+        >
+          <h2
+            class="text-2xl sm:text-3xl font-semibold tracking-tight text-[#3B5241]"
+          >
+            Work Experience
+          </h2>
+          <svg
+            class="w-6 h-6 text-[#3B5241] transform transition-transform duration-300 group-open:rotate-180"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M19 9l-7 7-7-7"
+            ></path>
+          </svg>
+        </summary>
+        <div id="experienceList" class="flex flex-col gap-2.5 mt-4"></div>
+      </details>
+
+      <!-- 3. RESEARCH WORK -->
+      <details id="research" class="mb-10 group" open>
+        <summary
+          class="flex justify-between items-center cursor-pointer pb-3 border-b border-[#3B5241]/30 list-none select-none"
+        >
+          <h2
+            class="text-2xl sm:text-3xl font-semibold tracking-tight text-[#3B5241]"
+          >
+            Research Work
+          </h2>
+          <svg
+            class="w-6 h-6 text-[#3B5241] transform transition-transform duration-300 group-open:rotate-180"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M19 9l-7 7-7-7"
+            ></path>
+          </svg>
+        </summary>
+        <div id="researchList" class="flex flex-col gap-2.5 mt-4"></div>
+      </details>
+
+      <!-- 4. SKILLS & LANGUAGES -->
+      <details id="skills" class="mb-8 group" open>
+        <summary
+          class="flex justify-between items-center cursor-pointer pb-3 border-b border-[#3B5241]/30 list-none select-none"
+        >
+          <h2
+            class="text-2xl sm:text-3xl font-semibold tracking-tight text-[#3B5241]"
+          >
+            Skills & Languages
+          </h2>
+          <svg
+            class="w-6 h-6 text-[#3B5241] transform transition-transform duration-300 group-open:rotate-180"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M19 9l-7 7-7-7"
+            ></path>
+          </svg>
+        </summary>
+
+        <div
+          class="mt-4 rounded-xl border border-[#3B5241]/20 divide-y divide-[#3B5241]/15 bg-[#F4F7F4]"
+        >
+          <div
+            class="px-5 sm:px-6 py-4 flex flex-col sm:flex-row sm:items-baseline gap-2 sm:gap-8"
+          >
+            <a
+              class="group inline-flex items-center gap-1.5 text-sm font-bold uppercase tracking-wider text-[#3B5241] sm:w-48 shrink-0 hover:text-[#5C7263] transition"
+            >
+              <span>Languages</span>
+              <span class="transition-transform group-hover:translate-x-1"
+                >↗</span
+              >
+            </a>
+            <div
+              id="languagesList"
+              class="flex flex-wrap gap-x-6 gap-y-1.5 text-base text-[#1A241E]/90 leading-relaxed"
+            ></div>
+          </div>
+
+          <div
+            class="px-5 sm:px-6 py-4 flex flex-col sm:flex-row sm:items-baseline gap-2 sm:gap-8"
+          >
+            <h3
+              class="text-sm font-bold uppercase tracking-wider text-[#3B5241] sm:w-48 shrink-0"
+            >
+              Sports
+            </h3>
+            <div
+              id="sportsList"
+              class="flex flex-wrap items-center gap-x-6 gap-y-1.5 text-base text-[#1A241E]/90 leading-relaxed"
+            ></div>
+          </div>
+        </div>
+      </details>
+    </main>
+
+    <script>
+      function fixAssetPath(path) {
+        if (!path) return "";
+        if (path.startsWith("http://") || path.startsWith("https://"))
+          return path;
+        const cleanPath = path.replace(/^\/+/, "");
+        return `../${cleanPath}`;
+      }
+
+      async function loadProfile() {
+        try {
+          const response = await fetch("../data.json");
+          const profile = await response.json();
+
+          document.title = `${profile.name} - Profile`;
+          document.getElementById("profileName").textContent =
+            profile.name || "";
+          document.getElementById("profileLocation").textContent =
+            profile.location ? `📍 ${profile.location}` : "";
+          document.getElementById("profileBio").textContent = profile.bio || "";
+          document.getElementById("profilePortrait").src = fixAssetPath(
+            profile.portrait,
+          );
+
+          const interestsEl = document.getElementById("profileInterests");
+          interestsEl.innerHTML = (profile.interests || [])
+            .map(
+              (item) => `
+              <span class="px-4 py-1.5 bg-[#E6ECE7] border border-[#3B5241]/25 rounded-full text-sm font-medium text-[#1A241E] transition-transform hover:-translate-y-0.5 cursor-default">
+                ${item}
+              </span>`,
+            )
+            .join("");
+
+          const eduEl = document.getElementById("educationList");
+          eduEl.innerHTML = (profile.education || [])
+            .map(
+              (edu) => `
+              <article class="p-4 sm:p-5 rounded-xl border border-[#3B5241]/20 border-l-4 border-l-[#3B5241] bg-[#F4F7F4] hover:bg-[#EBF1EC] transition-colors duration-200">
+                <div class="flex flex-col md:flex-row md:justify-between md:items-baseline mb-1 gap-1.5">
+                  <h3 class="text-lg sm:text-xl font-semibold text-[#1A241E]">${edu.degree || ""}</h3>
+                  <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-[#5C7263] shrink-0">${edu.year || ""}</span>
+                </div>
+                <div class="text-sm sm:text-base font-medium text-[#1A241E]/90 mb-1.5">${edu.school || ""}</div>
+                ${
+                  edu.advisor
+                    ? `<div class="text-xs font-medium text-[#1A241E]/80 mb-1.5 flex items-center gap-2 flex-wrap">
+                        <span class="px-2.5 py-0.5 bg-[#D4E0D6] border border-[#3B5241]/20 rounded-md text-[#1A241E] font-medium">${edu.advisor}</span>
+                       </div>`
+                    : ""
+                }
+                <p class="text-sm sm:text-base text-[#1A241E]/80 leading-snug">${edu.desc || ""}</p>
+              </article>`,
+            )
+            .join("");
+
+          const expEl = document.getElementById("experienceList");
+          expEl.innerHTML = (profile.experience || [])
+            .map(
+              (exp) => `
+              <article class="p-4 sm:p-5 rounded-xl border border-[#3B5241]/20 border-l-4 border-l-[#3B5241] bg-[#F4F7F4] hover:bg-[#EBF1EC] transition-colors duration-200">
+                <div class="flex flex-col md:flex-row md:justify-between md:items-baseline mb-1 gap-1.5">
+                  <h3 class="text-lg sm:text-xl font-semibold text-[#1A241E]">${exp.title || ""}</h3>
+                  <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-[#5C7263] shrink-0">${exp.year || ""}</span>
+                </div>
+                <div class="text-sm sm:text-base font-medium text-[#1A241E]/90 mb-1.5">${exp.company || ""}</div>
+                <p class="text-sm sm:text-base text-[#1A241E]/80 leading-snug">${exp.desc || ""}</p>
+              </article>`,
+            )
+            .join("");
+
+          const resEl = document.getElementById("researchList");
+          resEl.innerHTML = (profile.research || [])
+            .map((res) => {
+              const highlightedAuthors = res.authors
+                ? res.authors.replace(
+                    /Dang V\.G\./g,
+                    '<strong class="text-[#3B5241] font-semibold">Dang V.G.</strong>',
+                  )
+                : "";
+
+              return `
+              <article class="p-4 sm:p-5 rounded-xl border border-[#3B5241]/20 border-l-4 border-l-[#3B5241] bg-[#F4F7F4] hover:bg-[#EBF1EC] transition-colors duration-200">
+                <div class="text-xs font-semibold uppercase tracking-wider text-[#5C7263] mb-1">${res.year || ""}</div>
+                <h3 class="text-base sm:text-lg font-bold leading-snug text-[#1A241E] mb-1">${res.title || ""}</h3>
+                ${highlightedAuthors ? `<div class="text-sm text-[#1A241E]/80 mb-1">${highlightedAuthors}</div>` : ""}
+                ${res.company ? `<div class="text-sm italic text-[#5C7263]">${res.company}</div>` : ""}
+                ${
+                  res.desc
+                    ? `<p class="mt-2 pt-2 border-t border-[#3B5241]/15 text-sm text-[#1A241E]/80 leading-snug">${res.desc}</p>`
+                    : ""
+                }
+              </article>`;
+            })
+            .join("");
+
+          const langEl = document.getElementById("languagesList");
+          langEl.innerHTML = (profile.languages || [])
+            .map((lang) => `<span>${lang}</span>`)
+            .join("");
+
+          const otherImages = profile.other_images || [];
+          const badminton = otherImages.find(
+            (s) => s.sport_name === "Badminton",
+          );
+          const tableTennis = otherImages.find(
+            (s) => s.sport_name === "Table Tennis",
+          );
+
+          function renderSport(label, groupClass, item) {
+            const images = item && item.images ? item.images : [];
+            const hasImages = images.length > 0;
+            const popupHtml = hasImages
+              ? `<div class="hidden group-hover/${groupClass}:inline-flex items-center gap-3 p-3.5 rounded-xl border border-[#3B5241]/40 bg-[#F4F7F4] shadow-2xl absolute bottom-full left-0 mb-3 z-30 w-max max-w-[90vw] overflow-x-auto cursor-default">
+                  ${images
+                    .map(
+                      (img) => `
+                      <img
+                        src="${fixAssetPath(img.url)}"
+                        alt="${img.name || ""}"
+                        title="${img.name || ""}"
+                        class="h-48 w-auto max-w-[360px] shrink-0 object-contain rounded-lg border border-[#3B5241]/25 bg-white"
+                      />`,
+                    )
+                    .join("")}
+                </div>`
+              : "";
+
+            return `
+              <div class="relative inline-block">
+                <span class="group/${groupClass} inline-block ${
+                  hasImages
+                    ? "border-b border-dashed border-[#3B5241] pb-0.5 cursor-pointer"
+                    : ""
+                }">
+                  ${label}
+                  ${popupHtml}
+                </span>
+              </div>`;
+          }
+
+          document.getElementById("sportsList").innerHTML =
+            renderSport("🏸 Badminton", "badminton", badminton) +
+            renderSport("🏓 Table Tennis", "tt", tableTennis);
+        } catch (err) {
+          console.error("Error loading data.json:", err);
+        }
+      }
+
+      const sidebar = document.getElementById("sidebar");
+      const overlay = document.getElementById("overlay");
+      const menuBtn = document.getElementById("menuBtn");
+      const iconOpen = document.getElementById("iconOpen");
+      const iconClose = document.getElementById("iconClose");
+      const navLinks = document.querySelectorAll(".nav-link");
+      let isNavOpen = false;
+
+      function toggleNav() {
+        isNavOpen = !isNavOpen;
+        if (isNavOpen) {
+          sidebar.classList.remove("-translate-x-full");
+          overlay.classList.remove("hidden");
+          setTimeout(() => overlay.classList.remove("opacity-0"), 10);
+          iconOpen.classList.add("hidden");
+          iconClose.classList.remove("hidden");
+        } else {
+          sidebar.classList.add("-translate-x-full");
+          overlay.classList.add("opacity-0");
+          setTimeout(() => overlay.classList.add("hidden"), 300);
+          iconOpen.classList.remove("hidden");
+          iconClose.classList.add("hidden");
+        }
+      }
+
+      menuBtn.addEventListener("click", toggleNav);
+      overlay.addEventListener("click", toggleNav);
+      navLinks.forEach((link) =>
+        link.addEventListener("click", () => {
+          if (isNavOpen) toggleNav();
+          const targetId = link.getAttribute("href");
+          if (targetId && targetId.startsWith("#")) {
+            const targetEl = document.querySelector(targetId);
+            if (targetEl && targetEl.tagName === "DETAILS") {
+              targetEl.open = true;
+            }
+          }
+        }),
+      );
+
+      loadProfile();
+    </script>
+  </body>
+</html>
